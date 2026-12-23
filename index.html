@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rohit Singh Bhailwal — Web &amp; Security</title>
+
+  <!-- SEO & Open Graph -->
+  <meta
+    name="description"
+    content="Portfolio of Rohit Singh Bhailwal — BCA (Cyber Security) student at Poornima University, Jaipur (2nd Year, 4th Sem). Front-end web builds, app security labs, and OSINT recon."
+  >
+  <meta name="author" content="Rohit Singh Bhailwal">
+  <meta name="theme-color" content="#09090b" id="theme-color-meta">
+  <meta property="og:title" content="Rohit Singh Bhailwal — Web &amp; Security">
+  <meta
+    property="og:description"
+    content="BCA (Cyber Security) student at Poornima University, Jaipur crafting sharp web interfaces and studying application security."
+  >
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <!-- Uncomment after GitHub Pages deployment:
+  <meta property="og:url" content="https://rohitbhailwal-crypto.github.io/responsive-portfolio/">
+  -->
+
+  <!-- Expressive Display Pairing (graceful system fallback if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+  >
+
+  <!-- Inline Geometric SVG Favicon (zero external asset errors) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2309090b'/%3E%3Crect x='4' y='4' width='56' height='56' fill='none' stroke='%2327272a' stroke-width='2'/%3E%3Ccircle cx='46' cy='18' r='6' fill='%23bef264'/%3E%3Ctext x='15' y='47' font-family='sans-serif' font-size='26' font-weight='800' fill='%23f4f4f5'%3ERB%3C/text%3E%3C/svg%3E"
+  >
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Prevent theme flash before paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("studio-theme");
+        var theme = saved === "light" || saved === "dark" ? saved : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+        var meta = document.getElementById("theme-color-meta");
+        if (meta) {
+          meta.setAttribute("content", theme === "light" ? "#f4f1ea" : "#09090b");
+        }
+      } catch (err) {
+        // Ignore storage restrictions
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- ========================
+       1. Minimal Top Bar
+       ======================== -->
+  <header class="topbar" id="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="wordmark" aria-label="Rohit Singh Bhailwal home">
+        <span class="wordmark-dot" aria-hidden="true"></span>
+        <span>ROHIT BHAILWAL</span>
+      </a>
+
+      <nav class="topbar-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#index" class="nav-item">Index</a>
+        <a href="#work" class="nav-item">Work</a>
+        <a href="#contact" class="nav-item">Contact</a>
+      </nav>
+
+      <div class="topbar-controls">
+        <button
+          type="button"
+          class="theme-switch"
+          id="theme-toggle"
+          aria-label="Switch to warm paper light mode"
+          title="Toggle Obsidian / Warm Paper theme"
+        >
+          <span class="theme-label" id="theme-label">LIGHT</span>
+          <span class="theme-indicator" aria-hidden="true"></span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-trigger"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==========================================
+         2. Asymmetric Editorial Hero + Tilt Stage
+         ========================================== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <!-- Left Poster Column -->
+        <div class="hero-left">
+          <p class="eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            BCA (Cyber Security) · Poornima University · 2nd Yr, 4th Sem · Jaipur
+          </p>
+
+          <h1 class="poster-title" id="hero-title">
+            <span class="title-line">Web &amp; Security,</span>
+            <span class="title-line">Kept <span class="accent-word">Sharp.</span></span>
+          </h1>
+
+          <p class="hero-intro">
+            Rohit Singh Bhailwal crafts clean, responsive front-end interfaces while
+            studying how web applications break—and how to keep them resilient.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-acid magnetic">
+              <span>Selected Work</span>
+              <span class="arrow" aria-hidden="true">&#8600;</span>
+            </a>
+            <a href="#contact" class="btn btn-line magnetic">
+              <span>Contact</span>
+            </a>
+          </div>
+
+          <div class="hero-links" aria-label="Direct links">
+            <button
+              type="button"
+              class="text-link copy-email-trigger magnetic"
+              data-email="rohitbhailwal@gmail.com"
+            >
+              Copy Email
+            </button>
+            <span class="sep" aria-hidden="true">/</span>
+            <a
+              href="https://github.com/rohitbhailwal-crypto"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-link magnetic"
+            >
+              GitHub &#8599;
+            </a>
+            <span class="sep" aria-hidden="true">/</span>
+            <a
+              href="https://www.linkedin.com/in/rohit-bhailwal-1971a2380"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-link magnetic"
+            >
+              LinkedIn &#8599;
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Interactive Floating Showcase Stage -->
+        <div class="hero-right">
+          <div class="stage-wrapper" id="stage-wrapper">
+            <div class="stage-card" id="stage-card" aria-live="polite">
+              <div class="stage-spotlight" aria-hidden="true"></div>
+              <div class="stage-grid-overlay" aria-hidden="true"></div>
+
+              <!-- Plate 01: Interface & Web -->
+              <div class="stage-plate is-active" data-plate="0">
+                <div class="plate-head">
+                  <span class="plate-index">01 / INTERFACE &amp; WEB</span>
+                  <span class="plate-status">ACTIVE FOCUS</span>
+                </div>
+
+                <div class="plate-art art-web" aria-hidden="true">
+                  <div class="wire-frame">
+                    <div class="wire-top">
+                      <span></span><span></span>
+                    </div>
+                    <div class="wire-hero-block"></div>
+                    <div class="wire-cols">
+                      <div class="wire-col accent-fill"></div>
+                      <div class="wire-col"></div>
+                    </div>
+                  </div>
+                  <div class="art-caption">HTML5 / CSS3 / JS</div>
+                </div>
+
+                <div class="plate-foot">
+                  <p class="plate-title">Responsive UI &amp; Design Systems</p>
+                  <p class="plate-meta">Semantic markup, fluid grids, accessible motion</p>
+                </div>
+              </div>
+
+              <!-- Plate 02: App Security Labs -->
+              <div class="stage-plate" data-plate="1">
+                <div class="plate-head">
+                  <span class="plate-index">02 / APP SECURITY LABS</span>
+                  <span class="plate-status">HANDS-ON LAB</span>
+                </div>
+
+                <div class="plate-art art-sec" aria-hidden="true">
+                  <svg class="art-svg" viewBox="0 0 260 170" fill="none">
+                    <rect x="20" y="15" width="220" height="140" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"/>
+                    <circle cx="130" cy="85" r="56" stroke="currentColor" stroke-opacity="0.28" stroke-width="1"/>
+                    <circle cx="130" cy="85" r="34" stroke="var(--accent-stroke)" stroke-width="1.5"/>
+                    <line x1="130" y1="15" x2="130" y2="155" stroke="currentColor" stroke-opacity="0.18" stroke-dasharray="4 4"/>
+                    <line x1="20" y1="85" x2="240" y2="85" stroke="currentColor" stroke-opacity="0.18" stroke-dasharray="4 4"/>
+                    <path d="M130 62 150 71v15c0 12-8.5 22-20 26-11.5-4-20-14-20-26V71l20-9z" fill="var(--accent-fill-soft)" stroke="var(--accent-stroke)" stroke-width="1.5"/>
+                    <circle cx="130" cy="86" r="4" fill="var(--accent-stroke)"/>
+                  </svg>
+                  <div class="art-caption">OWASP / BURP SUITE</div>
+                </div>
+
+                <div class="plate-foot">
+                  <p class="plate-title">OWASP Juice Shop Testing</p>
+                  <p class="plate-meta">Traffic inspection, request analysis, lab notes</p>
+                </div>
+              </div>
+
+              <!-- Plate 03: OSINT & Recon -->
+              <div class="stage-plate" data-plate="2">
+                <div class="plate-head">
+                  <span class="plate-index">03 / OSINT &amp; RECON</span>
+                  <span class="plate-status">RESEARCH</span>
+                </div>
+
+                <div class="plate-art art-osint" aria-hidden="true">
+                  <svg class="art-svg" viewBox="0 0 260 170" fill="none">
+                    <circle cx="130" cy="85" r="68" stroke="currentColor" stroke-opacity="0.18" stroke-width="1"/>
+                    <circle cx="130" cy="85" r="44" stroke="currentColor" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 5"/>
+                    <circle cx="130" cy="85" r="20" stroke="var(--accent-stroke)" stroke-width="1.5"/>
+                    <line x1="130" y1="85" x2="188" y2="45" stroke="var(--accent-stroke)" stroke-width="1.5"/>
+                    <line x1="130" y1="85" x2="72" y2="112" stroke="currentColor" stroke-opacity="0.35" stroke-width="1"/>
+                    <line x1="130" y1="85" x2="165" y2="132" stroke="currentColor" stroke-opacity="0.35" stroke-width="1"/>
+                    <circle cx="130" cy="85" r="4.5" fill="var(--accent-stroke)"/>
+                    <circle cx="188" cy="45" r="5" fill="var(--accent-stroke)"/>
+                    <circle cx="72" cy="112" r="4" fill="currentColor" fill-opacity="0.75"/>
+                    <circle cx="165" cy="132" r="4" fill="currentColor" fill-opacity="0.75"/>
+                    <circle cx="92" cy="42" r="3" fill="currentColor" fill-opacity="0.5"/>
+                  </svg>
+                  <div class="art-caption">MAIGRET / KALI LINUX</div>
+                </div>
+
+                <div class="plate-foot">
+                  <p class="plate-title">Digital Footprint Enumeration</p>
+                  <p class="plate-meta">Structured public-source recon &amp; documentation</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 Interactive Index Selectors Controlling the Stage -->
+          <div class="stage-switcher" role="tablist" aria-label="Switch showcase preview">
+            <button
+              type="button"
+              class="switch-item is-active"
+              role="tab"
+              aria-selected="true"
+              data-stage="0"
+            >
+              <span class="switch-num">01</span>
+              <span class="switch-label">Interface &amp; Web</span>
+              <span class="switch-arrow" aria-hidden="true">&#8599;</span>
+            </button>
+
+            <button
+              type="button"
+              class="switch-item"
+              role="tab"
+              aria-selected="false"
+              data-stage="1"
+            >
+              <span class="switch-num">02</span>
+              <span class="switch-label">App Security Labs</span>
+              <span class="switch-arrow" aria-hidden="true">&#8599;</span>
+            </button>
+
+            <button
+              type="button"
+              class="switch-item"
+              role="tab"
+              aria-selected="false"
+              data-stage="2"
+            >
+              <span class="switch-num">03</span>
+              <span class="switch-label">OSINT &amp; Recon</span>
+              <span class="switch-arrow" aria-hidden="true">&#8599;</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         3. Numbered Index / Capabilities Accordion
+         ========================================== -->
+    <section class="section index-section" id="index" aria-labelledby="index-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">01 — CAPABILITIES</p>
+          <h2 class="section-heading" id="index-heading">DISCIPLINES &amp; INDEX</h2>
+          <p class="section-note">
+            Select any row to expand tools, approach, and matching practice notes.
+          </p>
+        </div>
+
+        <div class="ledger" id="capabilities-ledger">
+          <!-- Row 01 -->
+          <article class="ledger-item is-open reveal" data-index="0">
+            <button
+              type="button"
+              class="ledger-trigger"
+              aria-expanded="true"
+              aria-controls="panel-01"
+            >
+              <span class="ledger-num">01</span>
+              <span class="ledger-main">
+                <span class="ledger-title">Interface &amp; Web</span>
+                <span class="ledger-sub">Semantic HTML5, expressive CSS3 systems &amp; clean Vanilla JS</span>
+              </span>
+              <span class="ledger-toggle" aria-hidden="true"></span>
+            </button>
+            <div class="ledger-panel" id="panel-01">
+              <div class="ledger-panel-inner">
+                <p class="ledger-desc">
+                  Building fast, accessible, responsive websites without framework bloat.
+                  Focused on sharp typographic hierarchy, CSS custom properties, smooth
+                  micro-interactions, and clean deployment pipelines on GitHub Pages.
+                </p>
+                <div class="ledger-meta-row">
+                  <ul class="tag-strip" aria-label="Web tools">
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>Basic JavaScript</li>
+                    <li>Git &amp; GitHub</li>
+                  </ul>
+                  <a href="#work-ui" class="inline-jump">View Showcase &#8600;</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Row 02 -->
+          <article class="ledger-item reveal" data-index="1">
+            <button
+              type="button"
+              class="ledger-trigger"
+              aria-expanded="false"
+              aria-controls="panel-02"
+            >
+              <span class="ledger-num">02</span>
+              <span class="ledger-main">
+                <span class="ledger-title">App Security Labs</span>
+                <span class="ledger-sub">HTTP inspection, OWASP Juice Shop testing &amp; secure thinking</span>
+              </span>
+              <span class="ledger-toggle" aria-hidden="true"></span>
+            </button>
+            <div class="ledger-panel" id="panel-02" hidden>
+              <div class="ledger-panel-inner">
+                <p class="ledger-desc">
+                  Practicing web application security inside isolated, authorized lab
+                  environments. Using Burp Suite on Kali Linux to examine request flows,
+                  observe common weaknesses firsthand, and understand how better front-end
+                  and validation habits reduce risk.
+                </p>
+                <div class="ledger-meta-row">
+                  <ul class="tag-strip" aria-label="Security tools">
+                    <li>OWASP Juice Shop</li>
+                    <li>Burp Suite</li>
+                    <li>Kali Linux</li>
+                  </ul>
+                  <a href="#work-juice" class="inline-jump">View Lab Notes &#8600;</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Row 03 -->
+          <article class="ledger-item reveal" data-index="2">
+            <button
+              type="button"
+              class="ledger-trigger"
+              aria-expanded="false"
+              aria-controls="panel-03"
+            >
+              <span class="ledger-num">03</span>
+              <span class="ledger-main">
+                <span class="ledger-title">OSINT &amp; Recon</span>
+                <span class="ledger-sub">Public footprint research &amp; Maigret enumeration workflows</span>
+              </span>
+              <span class="ledger-toggle" aria-hidden="true"></span>
+            </button>
+            <div class="ledger-panel" id="panel-03" hidden>
+              <div class="ledger-panel-inner">
+                <p class="ledger-desc">
+                  Exploring ethical open-source intelligence techniques using Maigret from
+                  the Kali Linux command line. Practicing disciplined verification, mapping
+                  publicly available identifiers, and documenting clear, structured notes.
+                </p>
+                <div class="ledger-meta-row">
+                  <ul class="tag-strip" aria-label="OSINT tools">
+                    <li>OSINT (Maigret)</li>
+                    <li>Kali Linux</li>
+                    <li>Documentation</li>
+                  </ul>
+                  <a href="#work-osint" class="inline-jump">View Recon Notes &#8600;</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         4. Bento Showcase — Practice Work
+         ========================================== -->
+    <section class="section work-section" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">02 — PRACTICE ARCHIVE</p>
+          <h2 class="section-heading" id="work-heading">SELECTED LABS &amp; BUILDS</h2>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Wide Feature Tile: Portfolio & UI Kit -->
+          <article class="bento-card bento-wide reveal" id="work-ui">
+            <div class="bento-top">
+              <span class="bento-num">A / 01</span>
+              <span class="bento-kind">DESIGN &amp; FRONT-END</span>
+            </div>
+
+            <div class="bento-visual visual-editorial" aria-hidden="true">
+              <div class="poster-mini">
+                <span class="poster-mini-big">UI</span>
+                <div class="poster-mini-bars">
+                  <span></span>
+                  <span class="lime"></span>
+                  <span></span>
+                </div>
+              </div>
+              <div class="poster-mini-grid">
+                <div></div><div></div><div></div><div></div>
+                <div class="solid"></div><div></div><div></div><div></div>
+              </div>
+            </div>
+
+            <div class="bento-content">
+              <h3 class="bento-title">Portfolio &amp; UI Kit</h3>
+              <p class="bento-desc">
+                Hands-on design engineering practice—crafting responsive editorial grids,
+                dark-to-paper theme tokens, accessible disclosures, and micro-motion using
+                nothing but HTML5, CSS3, and Vanilla JavaScript.
+              </p>
+              <div class="bento-foot">
+                <ul class="tag-strip">
+                  <li>HTML5</li>
+                  <li>CSS3</li>
+                  <li>Vanilla JS</li>
+                  <li>GitHub Pages</li>
+                </ul>
+                <a
+                  href="https://github.com/rohitbhailwal-crypto"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="bento-link"
+                >
+                  GitHub &#8599;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Side Tile: OWASP Juice Shop Lab Notes -->
+          <article class="bento-card reveal" id="work-juice" style="--delay: 80ms;">
+            <div class="bento-top">
+              <span class="bento-num">B / 02</span>
+              <span class="bento-kind">APP SECURITY</span>
+            </div>
+
+            <div class="bento-visual visual-target" aria-hidden="true">
+              <div class="crosshair-wrap">
+                <span class="ch-ring ch-outer"></span>
+                <span class="ch-ring ch-mid"></span>
+                <span class="ch-dot"></span>
+              </div>
+            </div>
+
+            <div class="bento-content">
+              <h3 class="bento-title">OWASP Juice Shop Lab Notes</h3>
+              <p class="bento-desc">
+                Personal study notes from testing intentionally vulnerable flows inside
+                OWASP Juice Shop—mapping requests with Burp Suite and learning how flaws
+                surface in real applications.
+              </p>
+              <div class="bento-foot">
+                <ul class="tag-strip">
+                  <li>OWASP</li>
+                  <li>Burp Suite</li>
+                  <li>Kali Linux</li>
+                </ul>
+                <a
+                  href="https://github.com/rohitbhailwal-crypto"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="bento-link"
+                >
+                  GitHub &#8599;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Full-width Compact Architectural Tile: Maigret Recon Notes -->
+          <article class="bento-card bento-horizontal reveal" id="work-osint" style="--delay: 140ms;">
+            <div class="bento-left-meta">
+              <div class="bento-top">
+                <span class="bento-num">C / 03</span>
+                <span class="bento-kind">OSINT &amp; RECON</span>
+              </div>
+              <h3 class="bento-title">Maigret Recon Notes</h3>
+              <p class="bento-desc">
+                Structured field notes from practicing ethical username enumeration with
+                Maigret on Kali Linux—focusing on signal verification, footprint awareness,
+                and clean documentation.
+              </p>
+            </div>
+
+            <div class="bento-right-meta">
+              <div class="signal-bars" aria-hidden="true">
+                <span></span><span></span><span class="lit"></span><span></span>
+                <span class="lit"></span><span></span><span class="lit"></span><span></span>
+                <span></span><span></span><span></span><span class="lit"></span>
+              </div>
+              <div class="bento-foot">
+                <ul class="tag-strip">
+                  <li>OSINT</li>
+                  <li>Maigret</li>
+                  <li>Kali Linux</li>
+                </ul>
+                <a
+                  href="https://github.com/rohitbhailwal-crypto"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="bento-link"
+                >
+                  GitHub &#8599;
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         5. Compact Contact Band
+         ========================================== -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-left reveal">
+          <p class="section-kicker">03 — CONTACT</p>
+          <h2 class="contact-title" id="contact-heading">LET’S TALK.</h2>
+          <p class="contact-lead">
+            Open to connecting with developers, cyber security learners, and fellow
+            students from Jaipur and beyond.
+          </p>
+
+          <div class="email-block">
+            <a href="mailto:rohitbhailwal@gmail.com" class="big-email">rohitbhailwal@gmail.com</a>
+            <button
+              type="button"
+              class="btn-copy-inline copy-email-trigger"
+              data-email="rohitbhailwal@gmail.com"
+              aria-label="Copy email address"
+            >
+              COPY
+            </button>
+          </div>
+
+          <div class="contact-profiles">
+            <a
+              href="https://github.com/rohitbhailwal-crypto"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="profile-line"
+            >
+              <span>GitHub</span>
+              <span>github.com/rohitbhailwal-crypto &#8599;</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/rohit-bhailwal-1971a2380"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="profile-line"
+            >
+              <span>LinkedIn</span>
+              <span>linkedin.com/in/rohit-bhailwal-1971a2380 &#8599;</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="studio-form reveal" id="contact-form" novalidate style="--delay: 90ms;">
+          <div class="form-grid-2">
+            <div class="form-field">
+              <label for="name">NAME</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                autocomplete="name"
+                aria-describedby="name-error"
+                required
+              >
+              <span class="field-msg" id="name-error" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="email">EMAIL</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@domain.com"
+                autocomplete="email"
+                aria-describedby="email-error"
+                required
+              >
+              <span class="field-msg" id="email-error" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="message">MESSAGE</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Tell me what you're building or researching..."
+              aria-describedby="message-error"
+              required
+            ></textarea>
+            <span class="field-msg" id="message-error" role="alert"></span>
+          </div>
+
+          <div class="form-submit-row">
+            <button type="submit" class="btn btn-acid magnetic">
+              <span>Send Draft</span>
+              <span class="arrow" aria-hidden="true">&#8599;</span>
+            </button>
+            <p class="form-disclaimer">Validates locally &amp; opens your email app.</p>
+          </div>
+
+          <div class="form-banner" id="form-banner" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-meta">ROHIT SINGH BHAILWAL &copy; <span id="current-year">2026</span></p>
+      <p class="footer-meta">POORNIMA UNIVERSITY · JAIPUR, IN</p>
+      <a href="#top" class="footer-meta footer-top">BACK TO TOP &#8593;</a>
+    </div>
+  </footer>
+
+  <!-- One-Click Email Copy Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    EMAIL COPIED — rohitbhailwal@gmail.com
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
